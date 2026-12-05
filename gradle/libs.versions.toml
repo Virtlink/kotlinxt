@@ -1,6 +1,6 @@
 [versions]
 # Plugins
-kotlin                          = "2.4.21"                  # https://kotlinlang.org/
+kotlin                          = "2.5.0"                  # https://kotlinlang.org/
 gitVersion                      = "3.4.0"                   # https://github.com/palantir/gradle-git-version
 nexuspublish                    = "2.0.0"                   # https://github.com/gradle-nexus/publish-plugin/
 # Annotations & Annotation Processors
